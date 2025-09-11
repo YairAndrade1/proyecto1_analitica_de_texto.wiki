@@ -1,0 +1,14 @@
+Welcome to the proyecto1_analitica_de_texto wiki!
+
+## Integrantes:
+* Lina Marcela Muñoz - 2023
+* Yair Andrade - 202310241
+* Ana Maria Sanchez -
+
+## Contenido:
+- [CanvasML](Canvas_ML)
+- [Entendimiento y preparación](Entendimiento_Preparacion)
+- [Modelado y evaluación](Modelado_Evaluacion)
+- [Resultados](Resultados)
+- [Gestión y Equipo](Gestion_y_Equipo)
+
