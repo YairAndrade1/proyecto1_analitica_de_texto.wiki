@@ -10,7 +10,7 @@ Welcome to the proyecto1_analitica_de_texto wiki!
 - [Entendimiento y preparación](Entendimiento_Preparacion)
 - [Modelado y evaluación](Modelado_Evaluacion)
 - [Resultados](Resultados)
-- [Gestión y Equipo](Gestion_y_Equipo)
+- [Gestión y Equipo](Trabajo-en-equipo)
 - [Video Explicativo]()
 
 ## Trabajo en equipo:
