@@ -24,7 +24,7 @@
  
 **Tareas:** El encargado revisar los datos de primera mano, y hacer el plan de limpieza sobre ellos.
 
-**Tiempo dedicado:** ~10 horas.
+**Tiempo dedicado:** ~18 horas.
 
 **Tareas en sí del proyecto:**
 * Preparamiento de datos (Validación de calidad de datos y realización del Bag of words).
@@ -37,7 +37,7 @@
 
 **Tareas:** Encargado de identificar el mejor modelo y hacer el análisis de resultados.
 
-**Tiempo dedicado:** ~10 horas.
+**Tiempo dedicado:** ~18 horas.
 
 **Retos enfrentados:** Decidir cuál era el mejor modelo, no siempre es el de mejores métricas, pues puede estar sobre ajustado y sesgado.
 
