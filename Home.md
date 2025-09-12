@@ -14,4 +14,4 @@ Welcome to the proyecto1_analitica_de_texto wiki!
 - [Video Explicativo]()
 
 ## Trabajo en equipo:
-- [Documentación trabajo en equipo](Trabajo_en_equipo)
+- [Documentación trabajo en equipo](https://github.com/YairAndrade1/proyecto1_analitica_de_texto/wiki/Trabajo-en-equipo)
