@@ -14,4 +14,4 @@ Welcome to the proyecto1_analitica_de_texto wiki!
 - [Video Explicativo]()
 
 ## Trabajo en equipo:
-- [Documentación trabajo en equipo](Canvas_ML)
+- [Documentación trabajo en equipo](Trabajo en equipo)
