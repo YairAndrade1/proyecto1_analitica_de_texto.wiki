@@ -20,7 +20,7 @@
 * Elaboración de informe y organización wiki.
 
 
-### Líder de datos (Yair Pachene)
+### Líder de datos (Yair Andrade)
  
 **Tareas:** El encargado revisar los datos de primera mano, y hacer el plan de limpieza sobre ellos.
 
@@ -64,7 +64,7 @@ Nota: Al usar colab, este trae incluido Gemini el cual automáticamente genera c
 
 Lina Muñoz (Líder de proyecto): 35 puntos.
 
-Yair Pachene (Líder de datos): 35 puntos.
+Yair Andrade(Líder de datos): 35 puntos.
 
 Ana Sánchez (Líder de analítica): 30 puntos.
 
