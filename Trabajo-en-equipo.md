@@ -17,7 +17,7 @@
 * Realización y perfeccionamiento del modelo linear SVM.
 * Generación de los Pipelines de todos los modelos finales.
 * Generación del archivo con datos de prueba compartidos con la etiqueta predecida.
-* Elaboración de informe y organización wiki.
+* Elaboración de informe de trabajo en equipo.
 
 
 ### Líder de datos (Yair Andrade)
@@ -31,7 +31,7 @@
 * Realización y perfeccionamiento del modelo linear KNN.
 * Análisis de las palabras más importantes en el modelo.
 * Realizar el Canvas
-* Elaboración de informe y organización wiki.
+* Organización wiki.
 
 ### Líder de analítica (Ana Sánchez)
 
@@ -45,7 +45,7 @@
 * Realización y perfeccionamiento del modelo de regresión logística.
 * Análisis de los resultados obtenidos
 * Realizar la presentación para el video.
-* Elaboración de informe y organización wiki.
+* Elaboración de informe.
 
 
 # Uso de ChatGPT en el proceso
