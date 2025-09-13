@@ -1,6 +1,6 @@
-Welcome to the proyecto1_analitica_de_texto wiki!
+Bienvenidos a nuestro proyecto de BI!
 
-## Integrantes
+## Integrantes de Grupo 38
 * Lina Marcela Muñoz - 202310172
 * Yair Andrade - 202310241
 * Ana Maria Sanchez - 202013587
