@@ -62,11 +62,11 @@ Nota: Al usar colab, este trae incluido Gemini el cual automáticamente genera c
 
 ## Distribución de puntos (100)
 
-Lina Muñoz (Líder de proyecto): 35 puntos.
+Lina Muñoz (Líder de proyecto): 33 puntos.
 
-Yair Andrade(Líder de datos): 35 puntos.
+Yair Andrade(Líder de datos): 33 puntos.
 
-Ana Sánchez (Líder de analítica): 30 puntos.
+Ana Sánchez (Líder de analítica): 33 puntos.
 
 
 
