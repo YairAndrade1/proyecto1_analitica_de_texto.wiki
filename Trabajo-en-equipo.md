@@ -1,6 +1,6 @@
 # Roles y tareas realizadas
 
-[Link al Excel con seguimiento de tareas](https://uniandes-my.sharepoint.com/:x:/r/personal/lm_munoz23_uniandes_edu_co/Documents/[Proyecto1_seguimiento.xlsx](https://uniandes-my.sharepoint.com/:x:/r/personal/lm_munoz23_uniandes_edu_co/Documents/Proyecto1_seguimiento.xlsx?d=we32b173ac6cf47db9c912d2c34c46b13&csf=1&web=1&e=naG3gu)?d=we32b173ac6cf47db9c912d2c34c46b13&csf=1&web=1&e=naG3gu)
+[Link al Excel con seguimiento de tareas](https://uniandes-my.sharepoint.com/:x:/g/personal/lm_munoz23_uniandes_edu_co/EToXK-PPxttHnJEtLDTEaxMB1e5s4I_AiZXsoE--XhCFJA?e=bcihuz)
 
 ### Líder de proyecto (Lina Muñoz)
 
