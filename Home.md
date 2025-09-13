@@ -8,7 +8,7 @@ Welcome to the proyecto1_analitica_de_texto wiki!
 ## Contenido:
 - [CanvasML](Canvas_ML)
 - [Entendimiento y preparación](Entendimiento_Preparacion)
-- [Modelado y evaluación](Modelado_Evaluacion)
+- [Modelado](Modelado)
 - [Resultados](Resultados)
 - [Gestión y Equipo](Trabajo-en-equipo)
 - [Video Explicativo]()
