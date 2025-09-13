@@ -12,4 +12,5 @@ Welcome to the proyecto1_analitica_de_texto wiki!
 - [Resultados](Resultados)
 - [Gestión y Equipo](Trabajo-en-equipo)
 - [Video Explicativo]()
+- [Informe del proyecto en PDF] ()
 
