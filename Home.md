@@ -11,7 +11,7 @@
 - [Modelado](Modelado)
 - [Resultados](Resultados)
 - [Gestión y Equipo](Trabajo-en-equipo)
-- [Video Explicativo]()
+- [Video Explicativo](https://youtu.be/G3ixNndBIwc?si=lmX6rrfJiwBejJNt)
 - [Informe del proyecto en PDF](https://github.com/user-attachments/files/22311500/Informe.Proyecto.1.Etapa.1.pdf)
 
 
