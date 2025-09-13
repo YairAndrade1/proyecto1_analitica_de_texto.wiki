@@ -1,4 +1,4 @@
-Bienvenidos a nuestro proyecto de BI!
+¡Bienvenidos a nuestro proyecto de BI!
 
 ## Integrantes de Grupo 38
 * Lina Marcela Muñoz - 202310172
