@@ -17,6 +17,7 @@
 
 ## Contenido Etapa 2
 - [Justificación y proceso de negocio](Roles_de_la_aplicación)
+- [Definiciones de reentrenamiento](Definiciones_de_reentrenamiento)
 - [Funcionalidad de la aplicación](Ejecución_de_la_pagina_web)
 - [Gestión y Equipo](Trabajo-en-equipo-Etapa2)
 - [Video Explicativo]()
