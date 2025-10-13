@@ -7,4 +7,3 @@ Aplicación (qué hace) | 1) Predice el ODS de uno o varios textos (ODS1/ODS3/OD
 Importancia para el rol | Reduce tiempos de lectura/clasificación; estandariza criterios; acelera la formulación, seguimiento y evaluación de políticas sectoriales alineadas a ODS.
 Conexión con el proceso de negocio | Se inserta en el ciclo de gestión de proyectos: Recepción de informes → Clasificación ODS → Priorización y asignación presupuestal → Monitoreo de indicadores. El endpoint /predict se integra con el sistema de radicación documental o el repositorio de reportes. El endpoint /retrain se usa en cierres trimestrales para incorporar nueva evidencia.
 
-</body></html>
