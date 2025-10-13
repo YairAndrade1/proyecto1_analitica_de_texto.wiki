@@ -68,7 +68,7 @@ Técnicamente, la función cumulative_retrain():
 - Requiere almacenar y acceder al dataset histórico completo, lo cual puede ser costoso en términos de espacio y tiempo de entrenamiento.
 - Aumenta el tiempo total de reentrenamiento en comparación con las otras estrategias.
 
-## Conclusión: Estrategia Implementada en el Proyecto
+## Conclusión: Estrategia recomendada en el Proyecto
 
 Tras evaluar las tres estrategias, se seleccionó la estrategia acumulativa (Cumulative Retrain) como la más adecuada para este proyecto.
 Esta decisión se fundamenta en su capacidad para mantener la información histórica sin perder la posibilidad de incorporar nuevos datos etiquetados, garantizando así la continuidad del aprendizaje del modelo y la consistencia en la clasificación de textos a lo largo del tiempo.
