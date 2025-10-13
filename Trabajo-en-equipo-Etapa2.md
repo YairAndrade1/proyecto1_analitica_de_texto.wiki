@@ -1,5 +1,5 @@
 # Etapa 2
-
+[Link al Excel con seguimiento de tareas](https://uniandes-my.sharepoint.com/:x:/g/personal/lm_munoz23_uniandes_edu_co/EToXK-PPxttHnJEtLDTEaxMB1e5s4I_AiZXsoE--XhCFJA?e=bcihuz)
 ## Roles y tareas realizadas
 
 ### Líder de proyecto (Lina Muñoz)
