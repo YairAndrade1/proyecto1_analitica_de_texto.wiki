@@ -1,5 +1,5 @@
-<html><head></head><body>
-Ítem | Contenido concreto para este proyecto
+
+|Item | Contenido concreto para este proyecto|
 -- | --
 Usuario / rol principal | Analista de Política Pública en Alcaldía/Secretaría de Planeación (o agencia multilateral). Roles secundarios: Coordinador de Salud Pública (ODS3), Líder de Programas Educativos (ODS4), Equipo de Ciencia de Datos (operación del modelo y reentrenos).
 Problema que enfrenta | Gran volumen de documentos y reportes (actas, diagnósticos, encuestas, noticias, minutas) difíciles de clasificar manualmente por ODS para priorizar políticas y presupuestos.
