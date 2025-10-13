@@ -20,6 +20,6 @@
 - [Definiciones de reentrenamiento](Definiciones_de_reentrenamiento)
 - [Funcionalidad de la aplicación](Ejecución_de_la_pagina_web)
 - [Gestión y Equipo](Trabajo-en-equipo-Etapa2)
-- [Video Explicativo]()
+- [Video Explicativo](https://youtu.be/qs3zD7dKx-Y)
 
 
