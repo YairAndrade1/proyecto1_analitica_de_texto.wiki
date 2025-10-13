@@ -5,7 +5,7 @@
 * Yair Andrade - 202310241
 * Ana Maria Sanchez - 202013587
 
-## Contenido
+## Contenido Etapa 1
 - [CanvasML](Canvas_ML)
 - [Entendimiento y preparación](Entendimiento_Preparacion)
 - [Modelado](Modelado)
@@ -13,5 +13,12 @@
 - [Gestión y Equipo](Trabajo-en-equipo)
 - [Video Explicativo](https://youtu.be/G3ixNndBIwc?si=lmX6rrfJiwBejJNt)
 - [Informe del proyecto en PDF](https://github.com/user-attachments/files/22311500/Informe.Proyecto.1.Etapa.1.pdf)
+
+
+## Contenido Etapa 2
+- [Justificación y proceso de negocio](Roles de la aplicación)
+- [Funcionalidad de la aplicación](Ejecución de la pagina web)
+- [Gestión y Equipo](Trabajo-en-equipo)
+- [Video Explicativo]()
 
 
