@@ -37,22 +37,22 @@ El reentrenamiento es fundamental para mantener la precisión del modelo a medid
 ### Estrategias de Reentrenamiento Implementadas
 
 #### Reentrenamiento Completo (`full`)
-- **Funcionalidad**: Combina los datos originales de entrenamiento con los nuevos datos proporcionados
-- **Uso recomendado**: Cuando se dispone de un conjunto sustancial de nuevos ejemplos (>100 por clase)
-- **Ventajas**: Asegura que el modelo mantenga el conocimiento previo mientras incorpora nuevos patrones
-- **Tiempo de procesamiento**: Mayor, pero garantiza estabilidad del modelo
+- **Funcionalidad**: Reentrena desde cero solo con los datos que ingrese el usuario
+- **Uso recomendado**: Cuando se quiere crear un modelo completamente nuevo basado únicamente en datos específicos
+- **Ventajas**: Control total sobre los datos de entrenamiento, modelo completamente personalizado
+- **Consideraciones**: Requiere un conjunto de datos robusto y representativo para mantener la calidad
 
-#### Reentrenamiento Incremental (`incremental`)
-- **Funcionalidad**: Actualiza el modelo existente únicamente con los nuevos datos
-- **Uso recomendado**: Para actualizaciones frecuentes con pocos ejemplos
-- **Ventajas**: Procesamiento rápido, ideal para ajustes menores
-- **Consideraciones**: Puede afectar el rendimiento en datos antiguos si se usa excesivamente
+#### Reentrenamiento Acumulativo (`cumulative`)
+- **Funcionalidad Recomendada**: Reentrenamiento desde cero con datos nuevos + anteriores
+- **Uso recomendado**: Para la mayoría de casos donde se quiere mantener el conocimiento previo e incorporar nueva información
+- **Ventajas**: Combina lo mejor de ambos mundos: preserva el aprendizaje anterior y adapta a nuevos patrones
+- **Tiempo de procesamiento**: Balanceado, garantiza continuidad y mejora del modelo
 
-#### Reentrenamiento Balanceado (`balanced`)
-- **Funcionalidad**: Ajusta automáticamente los pesos de las clases para corregir desbalances
-- **Uso recomendado**: Cuando los nuevos datos favorecen significativamente una clase específica
-- **Ventajas**: Previene el sesgo hacia clases mayoritarias
-- **Impacto**: Mejora la precisión en clases minoritarias
+#### Votación de Modelos  (`ensemble`)
+- **Funcionalidad**:  Implementa votación de modelos para combinar predicciones
+- **Uso recomendado**: Para mejorar la robustez y precisión general del sistema de clasificación
+- **Ventajas**: Reduce la varianza y mejora la estabilidad de las predicciones
+- **Impacto**: Mayor confiabilidad en las clasificaciones finales
 
 ### Proceso de Validación y Retroalimentación
 El sistema de reentrenamiento incluye validación automática que:
