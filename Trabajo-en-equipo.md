@@ -88,8 +88,11 @@ Ana Sánchez (Líder de analítica): 33 puntos.
 ### Líder de proyecto (Lina Muñoz)
 
 **Tareas:** Lideró el diseño del pipeline de datos y la automatización del flujo de entrenamiento y predicción. Además, realizó la comparación de resultados frente al modelo de la etapa 1.
+
 **Tiempo dedicado:** ~20 horas.
+
 **Retos enfrentados:** Mantener la coherencia entre los módulos de datos, el pipeline y la API durante el desarrollo conjunto.
+
 **Soluciones planteadas:** Creación de un pipeline modular y coordinación constante entre los responsables del modelo y la aplicación.
 
 **Tareas en sí del proyecto:**
@@ -103,8 +106,11 @@ Ana Sánchez (Líder de analítica): 33 puntos.
 ### Ingeniera de software (Ana Sánchez)
 
 **Tareas:** Responsable del desarrollo de la aplicación web y de los endpoints REST que permiten la comunicación con el modelo analítico.
+
 **Tiempo dedicado:** ~19 horas.
+
 **Retos enfrentados:** Lograr una integración fluida entre la API, el modelo y la interfaz de usuario, garantizando un tiempo de respuesta óptimo.
+
 **Soluciones planteadas:** Uso de un framework ligero para la API (Flask), pruebas con datos controlados y validación del esquema JSON para evitar errores de comunicación.
 
 **Tareas en sí del proyecto:**
@@ -118,8 +124,11 @@ Ana Sánchez (Líder de analítica): 33 puntos.
 ### Líder de datos (Yair Andrade)
 
 **Tareas:** Responsable de la aumentación de datos y el reentrenamiento del modelo.
+
 **Tiempo dedicado:** ~18 horas.
+
 **Retos enfrentados:** Asegurar la calidad de los datos aumentados y mantener el balance adecuado entre clases sin introducir sesgos.
+
 **Soluciones planteadas:** Verificación manual de las muestras generadas mediante prompting y validación con diferentes tasas de aumentación.
 
 **Tareas en sí del proyecto:**
@@ -140,7 +149,6 @@ Ana Sánchez (Líder de analítica): 33 puntos.
 * Asistencia para resolver errores de serialización del modelo y validación JSON.
 * Apoyo en la redacción técnica del documento final y organización de secciones.
 
----
 
 ## Distribución de puntos (100)
 
