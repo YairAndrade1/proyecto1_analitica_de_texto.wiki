@@ -64,7 +64,7 @@ Técnicamente, la función cumulative_retrain():
 
 - Genera un modelo confiable, pues conserva conocimiento anterior, que sabemos que es valioso, por los resultados que se obtuvieron en la primera y segunda etapa.
 
-Desventajas:
+**Desventajas:**
 - Requiere almacenar y acceder al dataset histórico completo, lo cual puede ser costoso en términos de espacio y tiempo de entrenamiento.
 - Aumenta el tiempo total de reentrenamiento en comparación con las otras estrategias.
 
