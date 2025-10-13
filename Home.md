@@ -16,8 +16,8 @@
 
 
 ## Contenido Etapa 2
-- [Justificación y proceso de negocio](Roles de la aplicación)
-- [Funcionalidad de la aplicación](Ejecución de la pagina web)
+- [Justificación y proceso de negocio](Roles_de_la_aplicación)
+- [Funcionalidad de la aplicación](Ejecución_de_la_pagina web)
 - [Gestión y Equipo](Trabajo-en-equipo)
 - [Video Explicativo]()
 
